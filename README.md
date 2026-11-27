@@ -24,13 +24,30 @@ to use [Git](https://git-scm.com/doc) and GitHub for version control.
 | Git | Track changes and manage project versions. | Completed |
 | GitHub | Share code and collaborate online. | In Progress |
 
+This project includes **version control** with Git and *clear documentation* with Markdown. You can use commands such as `git commit` to save changes.
+
+> "Code is like humor. When you have to explain it, it’s bad." - Cory House
+
 ## Installation
 
 Installation instructions.
 
 ## Usage
 
-How to use the project.
+## Usage
+
+```python
+# This is a simple Python function to add two numbers
+
+def add_numbers(a, b):
+    """Return the sum of a and b."""
+    return a + b
+
+# Example usage
+result = add_numbers(5, 7)
+
+print("The sum is:", result)
+```
 
 ## License
 
