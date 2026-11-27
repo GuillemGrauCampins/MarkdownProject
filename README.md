@@ -1,0 +1,5 @@
+# Markdown and Git Homework
+
+This project is part of my Development Environments course.
+It is created to practise Markdown formatting and learn how
+to use Git and GitHub for version control.
