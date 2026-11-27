@@ -14,6 +14,8 @@ This project is part of my Development Environments course.
 It is created to practise Markdown formatting and learn how
 to use [Git](https://git-scm.com/doc) and GitHub for version control.
 
+![Project Logo](images/logo.png)
+
 ## Features
 
 Project features.
