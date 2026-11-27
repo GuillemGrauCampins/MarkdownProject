@@ -2,7 +2,7 @@
 
 This project is part of my Development Environments course.
 It is created to practise Markdown formatting and learn how
-to use Git and GitHub for version control.
+to use [Git](https://git-scm.com/doc) and GitHub for version control.
 
 ## Table of Contents
 
