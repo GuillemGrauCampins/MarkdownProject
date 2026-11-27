@@ -18,7 +18,11 @@ to use [Git](https://git-scm.com/doc) and GitHub for version control.
 
 ## Features
 
-Project features.
+| Feature | Description | Status |
+|---|---|---|
+| Markdown | Create and edit documentation using Markdown. | Completed |
+| Git | Track changes and manage project versions. | Completed |
+| GitHub | Share code and collaborate online. | In Progress |
 
 ## Installation
 
