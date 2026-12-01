@@ -13,6 +13,7 @@
 This project is part of my Development Environments course.
 It is created to practise Markdown formatting and learn how
 to use [Git](https://git-scm.com/doc) and GitHub for version control.
+This project also helps me understand how Git tracks changes over time.
 
 ![Project Logo](images/logo.png)
 
